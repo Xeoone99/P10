@@ -1,0 +1,32 @@
+<html>
+<head>
+    <title>Hitung Gaji Karyawan Berdasarkan Golongan</title>
+</head>
+<body>
+    <h1>Perhitungan Upah Karyawan (Golongan)</h1>
+    <form method="post" action="gaji_golongan_proses.php">
+        <table>
+            <tr>
+                <td>Jumlah Jam Kerja (per Minggu)</td>
+                <td>:</td>
+                <td><input type="text" name="jam_kerja"> jam</td>
+            </tr>
+            <tr>
+                <td>Pilih Golongan Karyawan</td>
+                <td>:</td>
+                <td>
+                    <select name="golongan">
+                        <option value="A">Golongan A</option>
+                        <option value="B">Golongan B</option>
+                        <option value="C">Golongan C</option>
+                        <option value="D">Golongan D</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="3"><input type="submit" value="Hitung Gaji"></td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
